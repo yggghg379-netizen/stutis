@@ -1,0 +1,65 @@
+const SERVICES = [
+  { id: "id", name: "PINKORI ID", url: "https://pinkori-id.vercel.app" },
+  { id: "game", name: "PINKORI Multiplayer", url: "https://pinkori-game.vercel.app" },
+  { id: "friends", name: "PINKORI Friends", url: "https://pinkori-friend.vercel.app" },
+  { id: "messages", name: "PINKORI Messages", url: "https://pinkori-text-chat.vercel.app" },
+  { id: "voice", name: "PINKORI Voice Chat", url: "https://pinkori-voice-chat.vercel.app" },
+  { id: "studio", name: "PINKORI Studio", url: "https://pinkoristudio.vercel.app" },
+  { id: "cdn", name: "PINKORI CDN", url: "https://pinkori-cdn.vercel.app" },
+  { id: "registration", name: "Account Registration", url: "https://pinkori-id.vercel.app" }
+];
+
+async function probe(service) {
+  const started = Date.now();
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 8000);
+  try {
+    const response = await fetch(service.url, {
+      method: "GET",
+      redirect: "follow",
+      cache: "no-store",
+      signal: controller.signal,
+      headers: { "user-agent": "PINKORI-Status/1.0" }
+    });
+    const latency = Date.now() - started;
+    const ok = response.status >= 200 && response.status < 400;
+    return {
+      id: service.id,
+      name: service.name,
+      status: ok ? "operational" : "down",
+      httpStatus: response.status,
+      latency,
+      checkedAt: new Date().toISOString()
+    };
+  } catch (error) {
+    return {
+      id: service.id,
+      name: service.name,
+      status: "down",
+      httpStatus: null,
+      latency: Date.now() - started,
+      error: error && error.name === "AbortError" ? "Timeout" : "Connection failed",
+      checkedAt: new Date().toISOString()
+    };
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+module.exports = async function handler(req, res) {
+  res.setHeader("Cache-Control", "no-store, max-age=0");
+  res.setHeader("Access-Control-Allow-Origin", "*");
+  res.setHeader("Access-Control-Allow-Methods", "GET, OPTIONS");
+  if (req.method === "OPTIONS") return res.status(204).end();
+  if (req.method !== "GET") return res.status(405).json({ error: "Method not allowed" });
+
+  const results = await Promise.all(SERVICES.map(probe));
+  const down = results.filter(item => item.status === "down").length;
+  const overall = down === 0 ? "operational" : down === results.length ? "down" : "degraded";
+  return res.status(200).json({
+    overall,
+    services: results,
+    checkedAt: new Date().toISOString(),
+    refreshSeconds: 30
+  });
+};
