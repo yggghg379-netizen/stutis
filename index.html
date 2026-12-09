@@ -73,7 +73,22 @@
       }).join("");
       document.getElementById("updated").textContent = "Last checked: " + new Date(data.checkedAt).toLocaleString();
     }
+    function showLocalFileNotice(){
+      document.getElementById("overall-title").textContent = "Start the status page through a web server";
+      document.getElementById("overall-note").textContent = "This file was opened directly from your computer. The /api/status endpoint only works over HTTP or HTTPS.";
+      const state = document.getElementById("overall-state");
+      state.className = "state degraded";
+      state.innerHTML = '<span class="dot"></span>Local file mode';
+      document.getElementById("services").innerHTML =
+        '<article class="card"><div><div class="name">Local preview</div><div class="meta">Run npx vercel dev in the project folder, then open http://localhost:3000</div></div><div class="right">'+stateMarkup("checking")+'</div></article>' +
+        '<article class="card"><div><div class="name">Published page</div><div class="meta">After deployment, open the project using its HTTPS Vercel address.</div></div><div class="right">'+stateMarkup("checking")+'</div></article>';
+      document.getElementById("updated").textContent = "Monitoring is paused while opened as a local file.";
+      const button = document.getElementById("refresh");
+      button.disabled = true;
+      button.textContent = "Open through HTTP";
+    }
     async function refresh(){
+      if (window.location.protocol === "file:") { showLocalFileNotice(); return; }
       const button = document.getElementById("refresh");
       button.disabled = true; button.textContent = "Checking…";
       try{
@@ -82,12 +97,13 @@
         render(await response.json());
       }catch(error){
         document.getElementById("overall-title").textContent = "Status check unavailable";
-        document.getElementById("overall-note").textContent = "The monitoring endpoint could not be reached.";
+        document.getElementById("overall-note").textContent = "The monitoring endpoint could not be reached. Open this page through the deployed HTTPS site or run it with Vercel Dev.";
         const state = document.getElementById("overall-state"); state.className="state down"; state.innerHTML='<span class="dot"></span>Monitor unavailable';
       }finally{button.disabled=false;button.textContent="Refresh status";}
     }
     document.getElementById("refresh").addEventListener("click",refresh);
-    refresh(); setInterval(refresh,30000);
+    if (window.location.protocol === "file:") showLocalFileNotice();
+    else { refresh(); setInterval(refresh,30000); }
   </script>
 </body>
 </html>
