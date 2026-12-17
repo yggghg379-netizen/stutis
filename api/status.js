@@ -6,7 +6,11 @@ const SERVICES = [
   { id: "voice", name: "PINKORI Voice Chat", url: "https://pinkori-voice-chat.vercel.app" },
   { id: "studio", name: "PINKORI Studio", url: "https://pinkoristudio.vercel.app" },
   { id: "cdn", name: "PINKORI CDN", url: "https://pinkori-cdn.vercel.app" },
-  { id: "registration", name: "Account Registration", url: "https://pinkori-id.vercel.app" }
+  { id: "registration", name: "Account Registration", url: "https://pinkori-id.vercel.app" },
+  { id: "web", name: "PINKORI Web Client", url: "https://pinkori.vercel.app/" },
+  { id: "mobile", name: "PINKORI Mobile Client", url: "https://pinkori-mobile-client.vercel.app/" },
+  { id: "profile", name: "PINKORI Profile", url: "https://pinkori-profile.vercel.app/" },
+  { id: "avatar", name: "PINKORI Avatar", url: "https://pinkori-avatar.vercel.app/" }
 ];
 
 async function probe(service) {
