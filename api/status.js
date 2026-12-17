@@ -2,7 +2,7 @@ const SERVICES = [
   { id: "id", name: "PINKORI ID", url: "https://pinkori-id.vercel.app" },
   { id: "game", name: "PINKORI Multiplayer", url: "https://pinkori-game.vercel.app" },
   { id: "friends", name: "PINKORI Friends", url: "https://pinkori-friend.vercel.app" },
-  { id: "messages", name: "PINKORI Messages", url: "https://pinkori-text-chat.vercel.app" },
+  { id: "messages", name: "PINKORI Mesanges", url: "https://pinkori-text-chat.vercel.app" },
   { id: "voice", name: "PINKORI Voice Chat", url: "https://pinkori-voice-chat.vercel.app" },
   { id: "studio", name: "PINKORI Studio", url: "https://pinkoristudio.vercel.app" },
   { id: "studio-mobile", name: "PINKORI Studio Mobile", url: "https://pinkoristudio-mobile.vercel.app/" },
