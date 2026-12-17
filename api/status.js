@@ -10,7 +10,8 @@ const SERVICES = [
   { id: "web", name: "PINKORI Web Client", url: "https://pinkori.vercel.app/" },
   { id: "mobile", name: "PINKORI Mobile Client", url: "https://pinkori-mobile-client.vercel.app/" },
   { id: "profile", name: "PINKORI Profile", url: "https://pinkori-profile.vercel.app/" },
-  { id: "avatar", name: "PINKORI Avatar", url: "https://pinkori-avatar.vercel.app/" }
+  { id: "avatar", name: "PINKORI Avatar", url: "https://pinkori-avatar.vercel.app/" },
+  { id: "market", name: "PINKORI Market", url: "https://pinkori-market.vercel.app/" }
 ];
 
 async function probe(service) {
