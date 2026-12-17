@@ -5,6 +5,7 @@ const SERVICES = [
   { id: "messages", name: "PINKORI Messages", url: "https://pinkori-text-chat.vercel.app" },
   { id: "voice", name: "PINKORI Voice Chat", url: "https://pinkori-voice-chat.vercel.app" },
   { id: "studio", name: "PINKORI Studio", url: "https://pinkoristudio.vercel.app" },
+  { id: "studio-mobile", name: "PINKORI Studio Mobile", url: "https://pinkoristudio-mobile.vercel.app/" },
   { id: "cdn", name: "PINKORI CDN", url: "https://pinkori-cdn.vercel.app" },
   { id: "registration", name: "Account Registration", url: "https://pinkori-id.vercel.app" },
   { id: "web", name: "PINKORI Web Client", url: "https://pinkori.vercel.app/" },
