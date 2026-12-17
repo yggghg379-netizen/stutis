@@ -33,6 +33,23 @@ const SERVICES = [
   { id: "create-audio", name: "PINKORI Create Audio", url: "https://pinkori-create-audio.vercel.app/" },
   { id: "call-voice", name: "PINKORI Call Voice", url: "https://pinkori-call-voice.vercel.app/" },
   { id: "call-video", name: "PINKORI Call Video", url: "https://pinkori-call-video.vercel.app/" },
+  { id: "pibux", name: "PINKORI Pibux", url: "https://pinkori-pibux.vercel.app/" },
+  { id: "open-game-details", name: "PINKORI Open Game Details", url: "https://pinkori-open-game-detals.vercel.app/" },
+  { id: "messanges", name: "PINKORI Messanges", url: "https://pinkori-messanges.vercel.app/" },
+  { id: "status-account", name: "PINKORI Status Account", url: "https://pinkori-status-account.vercel.app/" },
+  { id: "create-communities", name: "PINKORI Create Communities", url: "https://pinkori-create-communities.vercel.app/" },
+  { id: "moderation", name: "PINKORI Moderation", url: "https://pinkori-moderation.vercel.app/" },
+  { id: "create-favorites", name: "PINKORI Create Favorites", url: "https://pinkori-create-favorites.vercel.app/" },
+  { id: "followers", name: "PINKORI Followers", url: "https://pinkori-followers.vercel.app/" },
+  { id: "create-avatar-backgrounds", name: "PINKORI Create Avatar Backgrounds", url: "https://pinkori-create-avatar-backgrounds.vercel.app/" },
+  { id: "create-avatar-hair", name: "PINKORI Create Avatar Hair", url: "https://pinkori-create-avatar-hair.vercel.app/" },
+  { id: "create-avatar-head", name: "PINKORI Create Avatar Head", url: "https://pinkori-create-avatar-head.vercel.app/" },
+  { id: "create-avatar-face", name: "PINKORI Create Avatar Face", url: "https://pinkori-create-avatar-face.vercel.app/" },
+  { id: "create-avatar-shirts", name: "PINKORI Create Avatar Shirts", url: "https://pinkori-create-avatar-shirts.vercel.app/" },
+  { id: "create-avatar-t-shirts", name: "PINKORI Create Avatar T-Shirts", url: "https://pinkori-create-avatar-t-shirts.vercel.app/" },
+  { id: "create-avatar-pants", name: "PINKORI Create Avatar Pants", url: "https://pinkori-create-avatar-pants.vercel.app/" },
+  { id: "create-avatar-accessories-head", name: "PINKORI Create Avatar Accessories Head", url: "https://pinkori-create-avatar-accesories-head.vercel.app/" },
+  { id: "create-avatar-accessories-face", name: "PINKORI Create Avatar Accessories Face", url: "https://pinkori-create-avatar-accesories-face.vercel.app/" },
   { id: "terms", name: "PINKORI Terms & Privacy", url: "https://pinkori-terms.vercel.app/" }
 ];
 
