@@ -16,6 +16,23 @@ const SERVICES = [
   { id: "age-verification", name: "PINKORI Age Verification", url: "https://pinkori-age-verifikation.vercel.app/" },
   { id: "quick-sign-in", name: "PINKORI Quick Sign-in", url: "https://quick-sign-in.vercel.app/" },
   { id: "quick-sign-in-login", name: "PINKORI Quick Sign-in Login", url: "https://log-in-quick-sign-in.vercel.app/" },
+  { id: "models", name: "PINKORI Models", url: "https://pinkori-models.vercel.app/" },
+  { id: "support", name: "PINKORI Support", url: "https://pinkori-support.vercel.app/" },
+  { id: "avatar-accessories-backwaist", name: "PINKORI Avatar Accessories Backwaist", url: "https://pinkori-avatar-accesories-backwaist.vercel.app/" },
+  { id: "avatar-accessories-sholder", name: "PINKORI Avatar Accessories Sholder", url: "https://pinkori-avatar-accesories-sholder.vercel.app/" },
+  { id: "avatar-accessories-face", name: "PINKORI Avatar Accessories Face", url: "https://pinkori-avatar-accesories-face.vercel.app/" },
+  { id: "avatar-accessories-head", name: "PINKORI Avatar Accessories Head", url: "https://pinkori-avatar-accesories-head.vercel.app/" },
+  { id: "avatar-pants", name: "PINKORI Avatar Pants", url: "https://pinkori-avatar-pants.vercel.app/" },
+  { id: "avatar-t-shirts", name: "PINKORI Avatar T-Shirts", url: "https://pinkori-avatar-t-shirts.vercel.app/" },
+  { id: "avatar-shirts", name: "PINKORI Avatar Shirts", url: "https://pinkori-avatar-shirts.vercel.app/" },
+  { id: "avatar-face", name: "PINKORI Avatar Face", url: "https://pinkori-avatar-face.vercel.app/" },
+  { id: "avatar-head", name: "PINKORI Avatar Head", url: "https://pinkori-avatar-head.vercel.app/" },
+  { id: "avatar-hair", name: "PINKORI Avatar Hair", url: "https://pinkori-avatar-hair.vercel.app/" },
+  { id: "avatar-backgrounds", name: "PINKORI Avatar Backgrounds", url: "https://pinkori-avatar-backgrounds.vercel.app/" },
+  { id: "create-models", name: "PINKORI Create Models", url: "https://pinkori-create-models.vercel.app/" },
+  { id: "create-audio", name: "PINKORI Create Audio", url: "https://pinkori-create-audio.vercel.app/" },
+  { id: "call-voice", name: "PINKORI Call Voice", url: "https://pinkori-call-voice.vercel.app/" },
+  { id: "call-video", name: "PINKORI Call Video", url: "https://pinkori-call-video.vercel.app/" },
   { id: "terms", name: "PINKORI Terms & Privacy", url: "https://pinkori-terms.vercel.app/" }
 ];
 
