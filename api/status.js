@@ -12,7 +12,7 @@ const SERVICES = [
   { id: "mobile", name: "PINKORI Mobile Client", url: "https://pinkori-mobile-client.vercel.app/" },
   { id: "profile", name: "PINKORI Profile", url: "https://pinkori-profile.vercel.app/" },
   { id: "avatar", name: "PINKORI Avatar", url: "https://pinkori-avatar.vercel.app/" },
-  { id: "market", name: "PINKORI Market", url: "https://pinkori-market.vercel.app/" },
+  { id: "market", name: "PINKORI Market", url: "https://pinkori-marketplace.vercel.app/" },
   { id: "age-verification", name: "PINKORI Age Verification", url: "https://pinkori-age-verifikation.vercel.app/" },
   { id: "quick-sign-in", name: "PINKORI Quick Sign-in", url: "https://quick-sign-in.vercel.app/" },
   { id: "quick-sign-in-login", name: "PINKORI Quick Sign-in Login", url: "https://log-in-quick-sign-in.vercel.app/" },
