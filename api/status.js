@@ -12,7 +12,8 @@ const SERVICES = [
   { id: "profile", name: "PINKORI Profile", url: "https://pinkori-profile.vercel.app/" },
   { id: "avatar", name: "PINKORI Avatar", url: "https://pinkori-avatar.vercel.app/" },
   { id: "market", name: "PINKORI Market", url: "https://pinkori-market.vercel.app/" },
-  { id: "age-verification", name: "PINKORI Age Verification", url: "https://pinkori-age-verifikation.vercel.app/" }
+  { id: "age-verification", name: "PINKORI Age Verification", url: "https://pinkori-age-verifikation.vercel.app/" },
+  { id: "quick-sign-in", name: "PINKORI Quick Sign-in", url: "https://quick-sign-in.vercel.app/" }
 ];
 
 async function probe(service) {
