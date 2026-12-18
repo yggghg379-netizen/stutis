@@ -4,6 +4,7 @@ const SERVICES = [
   { id: "friends", name: "PINKORI Friend Module", url: "https://pinkori-friend.vercel.app" },
   { id: "friends-site", name: "PINKORI Friends", url: "https://pinkori-friends.vercel.app/" },
   { id: "messages", name: "PINKORI Text Chat", url: "https://pinkori-text-chat.vercel.app" },
+  { id: "notifications", name: "PINKORI Notifications", url: "https://pinkori-notifications.vercel.app/" },
   { id: "voice", name: "PINKORI Voice Chat", url: "https://pinkori-voice-chat.vercel.app" },
   { id: "studio", name: "PINKORI Studio", url: "https://pinkoristudio.vercel.app" },
   { id: "studio-mobile", name: "PINKORI Studio Mobile", url: "https://pinkoristudio-mobile.vercel.app/" },
