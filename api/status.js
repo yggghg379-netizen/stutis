@@ -54,7 +54,8 @@ const SERVICES = [
   { id: "create-avatar-accessories-face", name: "PINKORI Create Avatar Accessories Face", url: "https://pinkori-create-avatar-accesories-face.vercel.app/" },
   { id: "terms", name: "PINKORI Terms & Privacy", url: "https://pinkori-terms.vercel.app/" },
   { id: "customize", name: "PINKORI Customize", url: "https://pinkori-customize.vercel.app/" },
-  { id: "play-game", name: "PINKORI Play Game", url: "https://pinkori-play-game.vercel.app/" }
+  { id: "play-game", name: "PINKORI Play Game", url: "https://pinkori-play-game.vercel.app/" },
+  { id: "continue-playing", name: "PINKORI Continue Playing", url: "https://continue-playing.vercel.app/" }
 ];
 
 async function probe(service) {
